@@ -1,0 +1,24 @@
+@font-face{font-family:Lexend;font-weight:400;src:url(file:///tmp/claude-0/s/875089860504/scratchpad/build/node_modules/@fontsource/lexend/files/lexend-latin-400-normal.woff2)}
+@font-face{font-family:Lexend;font-weight:500;src:url(file:///tmp/claude-0/s/875089860504/scratchpad/build/node_modules/@fontsource/lexend/files/lexend-latin-500-normal.woff2)}
+@font-face{font-family:Lexend;font-weight:600;src:url(file:///tmp/claude-0/s/875089860504/scratchpad/build/node_modules/@fontsource/lexend/files/lexend-latin-600-normal.woff2)}
+@font-face{font-family:Lexend;font-weight:700;src:url(file:///tmp/claude-0/s/875089860504/scratchpad/build/node_modules/@fontsource/lexend/files/lexend-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{width:393px;height:852px;overflow:hidden;background:#121212;color:#fcfcfd;font:400 14px/20px Lexend,sans-serif;position:relative}
+.sb{height:59px;display:flex;justify-content:space-between;align-items:center;padding:14px 32px 0;font-weight:600;font-size:16px}
+.sb i{width:72px;height:12px;border-radius:6px;background:linear-gradient(90deg,#fcfcfd 70%,#fcfcfd55 0)}
+.top{display:flex;align-items:center;gap:12px;padding:8px 24px 12px}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#ff3988,#7230ff);display:grid;place-items:center;font-weight:700}
+h1{font-size:24px;line-height:32px;font-weight:700}h2{font-size:18px;line-height:24px;font-weight:700}
+.muted{color:#abb1ba}.sub{color:#7a7f89;font-size:12px;line-height:16px}
+.pad{padding:0 24px}
+.card{background:#1d1f23;border:1px solid #282b31;border-radius:16px;padding:16px}
+.glass{background:linear-gradient(160deg,#ff398833,#7230ff26);border:1px solid #ffffff22;border-radius:20px;padding:18px;backdrop-filter:blur(40px)}
+.btn{display:block;text-align:center;height:48px;line-height:48px;border-radius:999px;background:#ff3988;font-weight:600;font-size:16px}
+.btn.o{background:none;border:1px solid #fcfcfd;line-height:46px}
+.chip{display:inline-block;padding:6px 14px;border-radius:999px;background:#282b31;font-weight:600;font-size:12px;line-height:16px}
+.chip.on{background:#ff3988}
+.row{display:flex;gap:12px;overflow:hidden}
+.poster{flex:none;width:112px;height:160px;border-radius:12px}
+.home{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#fcfcfd}
+.tabs{position:absolute;bottom:0;left:0;right:0;height:84px;background:#17181c;border-top:1px solid #282b31;display:flex;justify-content:space-around;padding-top:12px;font-size:10px;font-weight:600;color:#7a7f89}
+.tabs b{display:block;width:24px;height:24px;margin:0 auto 4px;border-radius:7px;background:#40444d}.tabs .on{color:#ff3988}.tabs .on b{background:#ff3988}
